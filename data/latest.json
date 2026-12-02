@@ -1,0 +1,253 @@
+{
+  "generated_at": "2026-12-02T02:32:05.240553+00:00",
+  "api_mode": "public (keyless)",
+  "breadth": {
+    "universe_size": 240,
+    "excluded_stablecoins": 10,
+    "total_market_cap_usd": 104905625152,
+    "windows": {
+      "24h": {
+        "count": 233,
+        "pct_up": 36.5,
+        "median_pct": -0.41,
+        "adv": 85,
+        "dec": 145,
+        "flat": 3
+      },
+      "7d": {
+        "count": 240,
+        "pct_up": 72.9,
+        "median_pct": 1.63,
+        "adv": 175,
+        "dec": 62,
+        "flat": 3
+      },
+      "30d": {
+        "count": 239,
+        "pct_up": 17.6,
+        "median_pct": -17.92,
+        "adv": 42,
+        "dec": 194,
+        "flat": 3
+      }
+    },
+    "breadth_index_30d": 17.6,
+    "near_ath_count": 31,
+    "top_gainers_30d": [
+      {
+        "symbol": "FIGHT",
+        "name": "FIGHT",
+        "change_pct": 529.42,
+        "market_cap": 54739129,
+        "price_usd": 0.02628076
+      },
+      {
+        "symbol": "OZA",
+        "name": "Ozapay",
+        "change_pct": 119.56,
+        "market_cap": 80811164,
+        "price_usd": 0.088812
+      },
+      {
+        "symbol": "UP",
+        "name": "Unitas",
+        "change_pct": 74.4,
+        "market_cap": 50023453,
+        "price_usd": 0.231575
+      },
+      {
+        "symbol": "BLESS",
+        "name": "Bless",
+        "change_pct": 58.17,
+        "market_cap": 28227690,
+        "price_usd": 0.01532638
+      },
+      {
+        "symbol": "SLC",
+        "name": "Silencio",
+        "change_pct": 55.72,
+        "market_cap": 14785424,
+        "price_usd": 0.00041835
+      }
+    ],
+    "top_losers_30d": [
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "change_pct": -70.01,
+        "market_cap": 391600960,
+        "price_usd": 0.01471158
+      },
+      {
+        "symbol": "STONK",
+        "name": "STONK",
+        "change_pct": -67.1,
+        "market_cap": 31649963,
+        "price_usd": 0.0413285
+      },
+      {
+        "symbol": "ANTFUN",
+        "name": "AntFun",
+        "change_pct": -54.11,
+        "market_cap": 15071827,
+        "price_usd": 0.00798433
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "change_pct": -52.12,
+        "market_cap": 236224355,
+        "price_usd": 0.806935
+      },
+      {
+        "symbol": "RIF",
+        "name": "Rootstock Infrastructure Framework",
+        "change_pct": -47.77,
+        "market_cap": 33312748,
+        "price_usd": 0.03329331
+      }
+    ]
+  },
+  "survival": {
+    "pools_sampled": 40,
+    "age_buckets": {
+      "<1h": {
+        "pools": 20,
+        "with_reserve_data": 20,
+        "median_reserve_usd": 1675.44,
+        "alive_10k": 3,
+        "alive_1k": 16
+      },
+      "1-24h": {
+        "pools": 3,
+        "with_reserve_data": 3,
+        "median_reserve_usd": 59860.18,
+        "alive_10k": 3,
+        "alive_1k": 3
+      },
+      "1-7d": {
+        "pools": 4,
+        "with_reserve_data": 4,
+        "median_reserve_usd": 24571.03,
+        "alive_10k": 2,
+        "alive_1k": 4
+      },
+      "7-30d": {
+        "pools": 0,
+        "with_reserve_data": 0,
+        "median_reserve_usd": null,
+        "alive_10k": 0,
+        "alive_1k": 0
+      },
+      "30d+": {
+        "pools": 13,
+        "with_reserve_data": 13,
+        "median_reserve_usd": 495536.47,
+        "alive_10k": 13,
+        "alive_1k": 13
+      }
+    },
+    "by_dex": {
+      "pumpswap": {
+        "pools": 17,
+        "median_reserve_usd": 86095.83
+      },
+      "pump-fun": {
+        "pools": 13,
+        "median_reserve_usd": 1630.92
+      },
+      "meteora-damm-v2": {
+        "pools": 3,
+        "median_reserve_usd": 15248.49
+      },
+      "letsbonk-fun": {
+        "pools": 2,
+        "median_reserve_usd": 3200.74
+      },
+      "meteora": {
+        "pools": 2,
+        "median_reserve_usd": 2025515.07
+      },
+      "raydium": {
+        "pools": 2,
+        "median_reserve_usd": 1568269.56
+      },
+      "orca": {
+        "pools": 1,
+        "median_reserve_usd": 2175262.36
+      }
+    },
+    "top_survivors": [
+      {
+        "name": "TRUMP / USDC",
+        "dex": "meteora",
+        "created_at": "2025-01-18T06:53:58Z",
+        "age_hours": 16387.64,
+        "reserve_usd": 3627101.083,
+        "volume_24h_usd": "9757848.54743065"
+      },
+      {
+        "name": "USELESS / SOL",
+        "dex": "raydium",
+        "created_at": "2026-05-01T00:03:14Z",
+        "age_hours": 5162.48,
+        "reserve_usd": 2641002.6498,
+        "volume_24h_usd": "1751664.59400049"
+      },
+      {
+        "name": "ZEC / SOL",
+        "dex": "orca",
+        "created_at": "2026-05-09T02:35:31Z",
+        "age_hours": 4967.94,
+        "reserve_usd": 2175262.3595,
+        "volume_24h_usd": "4344791.14511576"
+      },
+      {
+        "name": "TROLL / SOL",
+        "dex": "pumpswap",
+        "created_at": "2025-04-20T18:30:26Z",
+        "age_hours": 14168.03,
+        "reserve_usd": 1970546.2428,
+        "volume_24h_usd": "235856.570852139"
+      },
+      {
+        "name": "CATE / SOL",
+        "dex": "pumpswap",
+        "created_at": "2026-07-26T16:32:43Z",
+        "age_hours": 3081.99,
+        "reserve_usd": 1457743.7574,
+        "volume_24h_usd": "1599519.43777055"
+      },
+      {
+        "name": "CLAUDIA / SOL",
+        "dex": "pumpswap",
+        "created_at": "2026-10-07T01:44:30Z",
+        "age_hours": 1344.79,
+        "reserve_usd": 573054.931,
+        "volume_24h_usd": "9763994.04484923"
+      },
+      {
+        "name": "SI / NVDAx",
+        "dex": "raydium",
+        "created_at": "2026-09-21T15:45:01Z",
+        "age_hours": 1714.78,
+        "reserve_usd": 495536.4668,
+        "volume_24h_usd": "946690.504573163"
+      },
+      {
+        "name": "STONK / SOL",
+        "dex": "meteora",
+        "created_at": "2026-08-12T10:51:40Z",
+        "age_hours": 2679.67,
+        "reserve_usd": 423929.0553,
+        "volume_24h_usd": "6744249.64177407"
+      }
+    ],
+    "methodology": "Cross-sectional snapshot from CoinGecko onchain new+trending pools. Trending pools over-represent survivors (survivorship bias) \u2014 treat older buckets as an upper bound. With COINGECKO_API_KEY set, cohort mode samples pools created 7d/30d ago via the pools list endpoint for unbiased survival rates."
+  },
+  "solana": {
+    "slot": 476401552,
+    "tps_avg": 1461.4,
+    "samples": 10
+  }
+}
